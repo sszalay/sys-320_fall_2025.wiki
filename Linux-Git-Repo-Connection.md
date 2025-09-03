@@ -7,9 +7,13 @@ Log onto the Linux box
 3.
 Next run these commands to setup a new user, change the hostname, and change the root password:
 `sudo useradd -m -s /bin/bash YourFirstName && sudo passwd YourFirstName`
+
 `sudo usermod -aG sudo YourFirstName`
+
 `sudo passwd root`
+
 `sudo hostnamectl set-hostname YourLastNameVM`
+
 
 4.
 Next run these commands to setup a new ssh-key:
