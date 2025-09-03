@@ -6,6 +6,7 @@ Log onto the Linux box
 
 3.
 Next run these commands to setup a new user, change the hostname, and change the root password:
+
 `sudo useradd -m -s /bin/bash YourFirstName && sudo passwd YourFirstName`
 
 `sudo usermod -aG sudo YourFirstName`
@@ -17,18 +18,23 @@ Next run these commands to setup a new user, change the hostname, and change the
 
 4.
 Next run these commands to setup a new ssh-key:
+
 `sudo su`
+
 `ssh-keygen -t ed25519 -C "scott.szalay@mymail.champlain.edu"`
+
 
 5.
 Then when prompted to add a passphrase. Add one and remember it. (It won't work if you don't have a passphrase)
 
 6.
 Then run this command to check that it's running:
+
 `eval "$(ssh-agent -s)`
 
 7.
 Next run this command so you can copy your ssh key:
+
 `cat /root/.ssh/id_ed25519.pub`
 
 8.
@@ -41,6 +47,7 @@ Click on new SSH key. Choose your title. Choose the ”Authentication key” opt
 
 10.
 Then run this command to check SSH connection:
+
 `ssh -T git@github.com`
 
 11.
@@ -48,19 +55,29 @@ Next install git if isn't already installed on your machine.
 
 12.
 Clone your repo with this command:
+
 `git clone <Your Repository's SSH Link>`
 
 13.
 Then cd into the repo and create a test file with these commands:
+
 `cd sys-320_fall_2025`
+
 `echo "Hello" > firstfile.txt`
+
 
 14.
 Running this command will prompt you with the next to commands to run:
+
 `git commit -m "Upload test file"`
+
 
 15.
 After that you can run these final commands to push your test file to your github repo:
+
 `git add .`
+
 `git commit -m "Test File"`
+
 `git push`
+
