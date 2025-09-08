@@ -38,4 +38,7 @@ After `cd` into your cloned repo and run these commands to create a folder and f
 `touch firstfile.ps1`
 
 8.
+After open the file and type in `PowerShell First File` as a test message.
+
+9.
 
