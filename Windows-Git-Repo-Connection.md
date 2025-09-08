@@ -18,3 +18,14 @@ Then use these commands to change the hostname and reboot for the change to take
 `Restart-Computer -Force`
 
 4.
+After this install Git and run it type `pwd` to see your working directory.
+
+5.
+Then goto your github repo and copy the https from the code drop down.
+
+6.
+The run this command to clone the repo:
+
+`git clone "github link"`
+
+7.
