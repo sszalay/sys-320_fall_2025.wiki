@@ -1,8 +1,13 @@
 1.
-Use these 2 commands to create a new local user through powershell (make sure to run powershell as admin)
+Use these 2 commands to create a new local user through powershell (make sure to run powershell as admin):
 
 `$Password = Read-Host -AsSecureString -Prompt "Enter password"`
 
 `New-LocalUser -Name "YourFirstName" -Password $Password -FullName "YourFirstName" -Description "Local user account"`
 
 2.
+Next use this command to add this newly created user to the administartors group:
+
+`Add-LocalGroupMember -Group "Administrators" -Member "YourFirstName"`
+
+3.
