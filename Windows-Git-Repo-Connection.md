@@ -11,6 +11,10 @@ Next use this command to add this newly created user to the administartors group
 `Add-LocalGroupMember -Group "Administrators" -Member "YourFirstName"`
 
 3.
-Then use this command to change the hostname:
+Then use these commands to change the hostname and reboot for the change to take affect:
 
 `Rename-Computer -NewName "ComputerName" -Force`
+
+`Restart-Computer -Force`
+
+4.
