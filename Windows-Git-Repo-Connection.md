@@ -29,3 +29,13 @@ The run this command to clone the repo:
 `git clone "github link"`
 
 7.
+After `cd` into your cloned repo and run these commands to create a folder and file:
+
+`mkdir week1`
+
+`cd week1`
+
+`touch firstfile.ps1`
+
+8.
+
