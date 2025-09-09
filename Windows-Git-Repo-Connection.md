@@ -48,3 +48,18 @@ Next when you run `git commit -m "test"` it will prompt you with 2 commands to r
 `git config --global user.email "github username"`
 
 10.
+Then make sure your `pwd` is the week1 folder in the cloned repo. Then run these commands:
+
+`git add .`
+
+`git commit -m "first fiel"`
+
+`git push`
+
+11.
+After running `git push` you will be prompted with a sign in page. You need to go back to github. Goto `Settings > Dev Settings > Personal access tokens`. Then generate a new classic one with these settings:
+
+<img width="825" height="868" alt="image" src="https://github.com/user-attachments/assets/d860783c-5d88-4e4d-8334-3fd86d799eff" />
+
+12.
+After paste the token in the sign in page, and the push should work.
