@@ -63,3 +63,5 @@ After running `git push` you will be prompted with a sign in page. You need to g
 
 12.
 After paste the token in the sign in page, and the push should work.
+
+<img width="825" height="868" alt="image" src="https://github.com/user-attachments/assets/8ed0ad73-b7a6-40dc-81b8-bd30d6d47a1a" />
