@@ -41,4 +41,10 @@ After `cd` into your cloned repo and run these commands to create a folder and f
 After open the file and type in `PowerShell First File` as a test message.
 
 9.
+Next when you run `git commit -m "test"` it will prompt you with 2 commands to run which are:
 
+`git config --global user.email "github email"`
+
+`git config --global user.email "github username"`
+
+10.
