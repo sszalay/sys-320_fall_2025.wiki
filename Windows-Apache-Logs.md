@@ -108,6 +108,11 @@ After running this script it lists all of the content of the `access.log` file:
 Get-Content -Path C:\xampp\apache\logs\access.log
 ```
 Then you can limit it to running the first or last 5 logs with this:
+
+<img width="1286" height="344" alt="Screenshot 2025-09-24 at 6 53 41 PM" src="https://github.com/user-attachments/assets/51abd5a3-7379-48d8-836d-9fb306472b56" />
+
+<img width="1301" height="349" alt="Screenshot 2025-09-24 at 6 53 54 PM" src="https://github.com/user-attachments/assets/225229d0-1e2e-4e5f-ad5a-405a4d403db8" />
+
 ```
 Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -First 5
 
@@ -117,6 +122,9 @@ Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -Last 5
 ```
 
 For this next one you need to make sure that the strings `" 400 "` and `" 404 "` have spaces around them to display only the error messages you want:
+
+<img width="1279" height="670" alt="Screenshot 2025-09-24 at 7 13 46 PM" src="https://github.com/user-attachments/assets/53306a96-1fb3-4ecf-86eb-ac46d7872590" />
+
 ```
 Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
 ```
