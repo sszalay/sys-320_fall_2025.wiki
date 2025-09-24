@@ -27,6 +27,7 @@ Next open a browser and goto `http://localhost` here you should see a splash scr
 
 6. Go back to the XAMPP Control Center. Click on the `Explorer` button. This will open the xampp folder in file explorer. Find and open the `htdocs` folder. Here are all of the default files.
 
-<img width="1050" height="829" alt="Screenshot 2025-09-24 at 5 30 23 PM" src="https://github.com/user-attachments/assets/b2354e11-d715-42f1-b432-b0d4f031fa80" />
+<img width="769" height="604" alt="Screenshot 2025-09-24 at 5 33 31 PM" src="https://github.com/user-attachments/assets/6f6662cc-a9d4-43ad-b9f9-a0983113f4cd" />
 
+7.
 
