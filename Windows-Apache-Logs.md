@@ -73,3 +73,6 @@ This is Page - 1 <br>
 
 </html>
 ```
+You can just duplicate and rename/refactor for pages 2 and 3.
+
+<img width="776" height="183" alt="Screenshot 2025-09-24 at 5 50 51 PM" src="https://github.com/user-attachments/assets/a06970c7-5aa0-4dc9-b581-72395afa1136" />
