@@ -1,3 +1,5 @@
+## Steps and Deliverables:
+
 1. 
 On the Windows box open a browser and download XAMPP. The opwn the installer when its finished downloaded.
 
