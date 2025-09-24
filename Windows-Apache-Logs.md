@@ -30,7 +30,11 @@ Next open a browser and goto `http://localhost` here you should see a splash scr
 <img width="769" height="604" alt="Screenshot 2025-09-24 at 5 33 31 PM" src="https://github.com/user-attachments/assets/6f6662cc-a9d4-43ad-b9f9-a0983113f4cd" />
 
 7.
-Then delete all of the files in this folder, and create a new text document. Then name it `index.html`. Next open it with Notepad++.
+Then delete all of the files in this folder, and create a new text document. Then name it `index.html`. On the top part of the file explorer window click the `View` tab. Then check the box that says `file extensions`. After delete the `.txt` exstension on your `index.html.txt` file. Next open it with Notepad++.
+
+<img width="800" height="211" alt="Screenshot 2025-09-24 at 5 38 08 PM" src="https://github.com/user-attachments/assets/b3d6bfd8-1c53-43f2-b360-5576c74c223e" />
+
+<img width="742" height="58" alt="Screenshot 2025-09-24 at 5 38 16 PM" src="https://github.com/user-attachments/assets/05ce5acf-b92b-4fd3-9d08-bc87472312e3" />
 
 <img width="639" height="426" alt="Screenshot 2025-09-24 at 5 36 57 PM" src="https://github.com/user-attachments/assets/0e992c8d-43e8-4373-9383-7fc8d5c28899" />
 
