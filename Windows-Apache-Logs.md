@@ -133,3 +133,11 @@ For this next one you need to make sure that the strings `" 400 "` and `" 404 "`
 Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
 ```
 
+Next to display logs that are NOT 200, we can you the reverse logic of `-NotMatch`
+
+<img width="1281" height="731" alt="Screenshot 2025-09-24 at 7 24 00 PM" src="https://github.com/user-attachments/assets/95e5472e-fb73-404a-9cf2-a1680f08416a" />
+
+```
+Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
+```
+
