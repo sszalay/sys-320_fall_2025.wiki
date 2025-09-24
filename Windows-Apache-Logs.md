@@ -77,7 +77,7 @@ You can just duplicate and rename/refactor for pages 2 and 3.
 
 <img width="776" height="183" alt="Screenshot 2025-09-24 at 5 50 51 PM" src="https://github.com/user-attachments/assets/a06970c7-5aa0-4dc9-b581-72395afa1136" />
 
-After adding/editing all of these files go back to the XAMPP Control Panel. Stop both `Apache & MySQL`. Then Start them again, after you can search `http://localhost` in the browser and you should see your updated website.
+After adding/editing all of these files go back to the XAMPP Control Panel. Stop both `Apache & MySQL`. Then Start them again, after you can search `http://localhost` or if you open a `cmd` or `PowerShell` window run `ipconfig` to get your IP. You can search that in the browser and get the same page. In the browser and you should see your updated website.
 
 <img width="467" height="260" alt="Screenshot 2025-09-24 at 5 52 18 PM" src="https://github.com/user-attachments/assets/3c65d30b-d856-44bd-a2d0-ba4637362752" />
 
