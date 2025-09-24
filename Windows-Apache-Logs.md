@@ -14,3 +14,11 @@ The installation wizard will pop-up. You can just spam `next` through it. Then w
 When XAMPP is done this window will pop-up. Check both boxes and click allow access.
 
 <img width="626" height="458" alt="image" src="https://github.com/user-attachments/assets/a35292af-1b53-46c5-94bd-3ec12c9cbbe6" />
+
+4.
+Then once in XAMPP control panel click start on `Apache & MySQL`. Another pop-up will appear same thing as before allow both.
+
+<img width="1037" height="751" alt="Screenshot 2025-09-24 at 1 45 02 PM" src="https://github.com/user-attachments/assets/1bacb5e0-533f-4a33-a2c7-bc7362549821" />
+
+5.
+
