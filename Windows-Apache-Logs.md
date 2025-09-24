@@ -6,7 +6,7 @@ On the Windows box open a browser and download XAMPP. The opwn the installer whe
 <img width="681" height="222" alt="Screenshot 2025-09-24 at 1 34 09 PM" src="https://github.com/user-attachments/assets/3e4f3b05-edcf-412b-9bd2-a7f1ea340641" />
 
 2.
-The installation wizard will pop-up. You can just spam `next` through it. Then wait for the install. While waiting for XAMPP to install go download and install notepad++ to avoid Windows shenanigans. 
+The installation wizard will pop-up. You can just spam `next` through it. Then wait for the install. While waiting for XAMPP to install, go download and install notepad++ to avoid Windows shenanigans. 
 
 <img width="663" height="510" alt="Screenshot 2025-09-24 at 1 41 11 PM" src="https://github.com/user-attachments/assets/c41ef035-b145-42f6-b1e8-1f88c226909d" />
 
