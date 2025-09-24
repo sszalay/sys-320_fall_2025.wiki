@@ -91,3 +91,10 @@ Also check so each page link works both ways.
 Now we need to make a few not found logs by searching for pages on the website that don't exist for example:
 
 <img width="723" height="308" alt="Screenshot 2025-09-24 at 6 37 06 PM" src="https://github.com/user-attachments/assets/7b6e8411-bae9-4ebb-8040-f5d5bdc7d390" />
+
+10.
+Next go on to your Xubuntu VM to do the same thing in the last step. Make a few not found logs.
+
+<img width="562" height="289" alt="Screenshot 2025-09-24 at 6 42 57 PM" src="https://github.com/user-attachments/assets/fee2d6ae-e796-42c3-8fb6-fc13fc829643" />
+
+11.
