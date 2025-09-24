@@ -57,3 +57,19 @@ This is the main page <br>
 
 </html>
 ```
+Here is also the template for the linked pages `(page1.html...)`
+
+```
+<html>
+
+<head>
+    <title>Page - 1</title>
+</head>
+
+<body>
+This is Page - 1 <br>
+<a href="index.html">Back to Main Page</a>
+</body>
+
+</html>
+```
