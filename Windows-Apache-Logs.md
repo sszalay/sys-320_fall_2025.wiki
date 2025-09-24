@@ -115,3 +115,9 @@ Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -First 5
 
 Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -Last 5
 ```
+
+For this next one you need to make sure that the strings `" 400 "` and `" 404 "` have spaces around them to display only the error messages you want:
+```
+Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
+```
+
