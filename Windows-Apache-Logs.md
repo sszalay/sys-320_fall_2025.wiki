@@ -104,6 +104,8 @@ Back on the Windows VM search for powershell ISE and run as admin. Then run `cd 
 
 After running this script it lists all of the content of the `access.log` file:
 
+<img width="1282" height="731" alt="Screenshot 2025-09-24 at 7 15 20 PM" src="https://github.com/user-attachments/assets/c78c07b2-1431-4b79-b886-458de71a030c" />
+
 ```
 Get-Content -Path C:\xampp\apache\logs\access.log
 ```
