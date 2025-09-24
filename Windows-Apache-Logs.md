@@ -81,6 +81,8 @@ You can just duplicate and rename/refactor for pages 2 and 3.
 
 After adding/editing all of these files go back to the XAMPP Control Panel. Stop both `Apache & MySQL`. Then Start them again, after you can search `http://localhost` or if you open a `cmd` or `PowerShell` window run `ipconfig` to get your IP. You can search that in the browser and get the same page. In the browser and you should see your updated website.
 
+### Deliverable 1:
+
 <img width="678" height="278" alt="Screenshot 2025-09-24 at 5 57 08 PM" src="https://github.com/user-attachments/assets/4c9566f0-9fc4-40ad-bbc3-98921c9ee7fa" />
 
 Also check so each page link works both ways.
