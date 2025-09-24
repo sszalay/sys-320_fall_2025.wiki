@@ -21,4 +21,7 @@ Then once in XAMPP control panel click start on `Apache & MySQL`. Another pop-up
 <img width="1037" height="751" alt="Screenshot 2025-09-24 at 1 45 02 PM" src="https://github.com/user-attachments/assets/1bacb5e0-533f-4a33-a2c7-bc7362549821" />
 
 5.
+Next open a browser and goto `http://localhost` here you should see a splash screen that tells you that XAMPP is working as intended.
+
+<img width="1285" height="793" alt="Screenshot 2025-09-24 at 5 27 30 PM" src="https://github.com/user-attachments/assets/266efa88-d75f-4a97-bedd-ec1f79ae0d57" />
 
