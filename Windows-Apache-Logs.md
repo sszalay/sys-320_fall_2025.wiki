@@ -30,4 +30,7 @@ Next open a browser and goto `http://localhost` here you should see a splash scr
 <img width="769" height="604" alt="Screenshot 2025-09-24 at 5 33 31 PM" src="https://github.com/user-attachments/assets/6f6662cc-a9d4-43ad-b9f9-a0983113f4cd" />
 
 7.
+Then delete all of the files in this folder, and create a new text document. Then name it `index.html`. Next open it with Notepad++.
+
+<img width="639" height="426" alt="Screenshot 2025-09-24 at 5 36 57 PM" src="https://github.com/user-attachments/assets/0e992c8d-43e8-4373-9383-7fc8d5c28899" />
 
