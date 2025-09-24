@@ -38,3 +38,22 @@ Then delete all of the files in this folder, and create a new text document. The
 
 <img width="639" height="426" alt="Screenshot 2025-09-24 at 5 36 57 PM" src="https://github.com/user-attachments/assets/0e992c8d-43e8-4373-9383-7fc8d5c28899" />
 
+8.
+Inside of the empty `index.html` file you can this to setup a basic landing page:
+
+```
+<html>
+
+<head>
+    <title>Main Page</title>
+</head>
+
+<body>
+This is the main page <br>
+<li><a href="page1.html">Page - 1</a></li>
+<li><a href="page2.html">Page - 2</a></li>
+<li><a href="page3.html">Page - 3</a></li>
+</body>
+
+</html>
+```
