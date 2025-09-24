@@ -88,3 +88,6 @@ After adding/editing all of these files go back to the XAMPP Control Panel. Stop
 Also check so each page link works both ways.
 
 9.
+Now we need to make a few not found logs by searching for pages on the website that don't exist for example:
+
+<img width="723" height="308" alt="Screenshot 2025-09-24 at 6 37 06 PM" src="https://github.com/user-attachments/assets/7b6e8411-bae9-4ebb-8040-f5d5bdc7d390" />
