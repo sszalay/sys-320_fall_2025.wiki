@@ -104,6 +104,8 @@ Back on the Windows VM search for powershell ISE and run as admin. Then run `cd 
 
 ### Deliverables 2-8:
 
+#### Deliverable 2:
+
 After running this script it lists all of the content of the `access.log` file:
 
 <img width="1282" height="731" alt="Screenshot 2025-09-24 at 7 15 20 PM" src="https://github.com/user-attachments/assets/c78c07b2-1431-4b79-b886-458de71a030c" />
@@ -111,6 +113,9 @@ After running this script it lists all of the content of the `access.log` file:
 ```
 Get-Content -Path C:\xampp\apache\logs\access.log
 ```
+
+#### Deliverable 3:
+
 Then you can limit it to running the first or last 5 logs with this:
 
 <img width="1286" height="344" alt="Screenshot 2025-09-24 at 6 53 41 PM" src="https://github.com/user-attachments/assets/51abd5a3-7379-48d8-836d-9fb306472b56" />
@@ -124,6 +129,7 @@ Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -First 5
 
 Get-Content -Path C:\xampp\apache\logs\access.log | Select-Object -Last 5
 ```
+#### Deliverable 4:
 
 For this next one you need to make sure that the strings `" 400 "` and `" 404 "` have spaces around them to display only the error messages you want:
 
@@ -133,6 +139,8 @@ For this next one you need to make sure that the strings `" 400 "` and `" 404 "`
 Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
 ```
 
+#### Deliverable 5:
+
 Next to display logs that are NOT 200, we can you the reverse logic of `-NotMatch`
 
 <img width="1281" height="731" alt="Screenshot 2025-09-24 at 7 24 00 PM" src="https://github.com/user-attachments/assets/95e5472e-fb73-404a-9cf2-a1680f08416a" />
@@ -140,6 +148,8 @@ Next to display logs that are NOT 200, we can you the reverse logic of `-NotMatc
 ```
 Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String " 200 " -NotMatch
 ```
+
+#### Deliverable 6:
 
 For the next one to display `.log` files in whole directory I use the same tricks from the previous deliverables:
 
@@ -150,4 +160,8 @@ $A = Get-Content -Path C:\xampp\apache\logs\*.log | Select-String -Pattern "erro
 
 $A[-5..-1]
 ```
+
+#### Deliverable 7:
+
+
 
