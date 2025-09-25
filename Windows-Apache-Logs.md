@@ -181,5 +181,32 @@ $ips | Where-Object { $_.IP -ilike "10.*"}
 
 #### Deliverable 8:
 
+Next I edit the last script with this addon at the end:
 
+<img width="893" height="415" alt="Screenshot 2025-09-24 at 9 00 37 PM" src="https://github.com/user-attachments/assets/22302a99-5b73-41eb-a229-d14345475564" />
+
+<img width="559" height="88" alt="Screenshot 2025-09-24 at 9 01 37 PM" src="https://github.com/user-attachments/assets/e7cb8221-ab5e-406b-9304-3c8281384d99" />
+
+```
+$notfounds = Get-Content C:\xampp\apache\logs\access.log | Select-String ' 404 '
+
+$regex = [regex] "(\d{1,3}\.){3}\d{1,3}"
+
+$ips_unorganized = $regex.Matches($notfounds)
+
+$ips = @()
+for($i=0; $i  -lt $ips_unorganized.Count; $i++){
+ $ips += [PSCustomObject]@{ "IP" = $ips_unorganized[$i].Value}
+}
+
+$ipsoftens = $ips | Where-Object { $_.IP -ilike "10.*"}
+$counts = $ipsoftens | Group-Object -Property IP
+$counts | Select-Object Count, Name
+```
+```
+$ipsoftens = $ips | Where-Object { $_.IP -ilike "10.*"}
+$counts = $ipsoftens | Group-Object -Property IP
+$counts | Select-Object Count, Name
+```
+#### Deliverable 9:
 
