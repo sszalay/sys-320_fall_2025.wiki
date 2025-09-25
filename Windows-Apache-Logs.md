@@ -141,3 +141,13 @@ Next to display logs that are NOT 200, we can you the reverse logic of `-NotMatc
 Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
 ```
 
+For the next one to display `.log` files in whole directory I use the same tricks from the previous deliverables:
+
+<img width="1068" height="452" alt="Screenshot 2025-09-24 at 8 16 57 PM" src="https://github.com/user-attachments/assets/55e9b437-0038-4331-8571-8a1cd4816b8a" />
+
+```
+$A = Get-Content -Path C:\xampp\apache\logs\*.log | Select-String -Pattern "error"
+
+$A[-5..-1]
+```
+
