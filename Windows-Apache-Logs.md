@@ -138,7 +138,7 @@ Next to display logs that are NOT 200, we can you the reverse logic of `-NotMatc
 <img width="1281" height="731" alt="Screenshot 2025-09-24 at 7 24 00 PM" src="https://github.com/user-attachments/assets/95e5472e-fb73-404a-9cf2-a1680f08416a" />
 
 ```
-Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String -Pattern " 404 "," 400 "
+Get-Content -Path C:\xampp\apache\logs\access.log |  Select-String " 200 " -NotMatch
 ```
 
 For the next one to display `.log` files in whole directory I use the same tricks from the previous deliverables:
