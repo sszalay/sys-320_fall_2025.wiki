@@ -163,5 +163,23 @@ $A[-5..-1]
 
 #### Deliverable 7:
 
+<img width="849" height="567" alt="Screenshot 2025-09-24 at 8 55 54 PM" src="https://github.com/user-attachments/assets/913292a9-e55b-4cec-9dff-d24577999d51" />
+
+```
+$notfounds = Get-Content C:\xampp\apache\logs\access.log | Select-String ' 404 '
+
+$regex = [regex] "(\d{1,3}\.){3}\d{1,3}"
+
+$ips_unorganized = $regex.Matches($notfounds)
+
+$ips = @()
+for($i=0; $i  -lt $ips_unorganized.Count; $i++){
+ $ips += [PSCustomObject]@{ "IP" = $ips_unorganized[$i].Value}
+}
+$ips | Where-Object { $_.IP -ilike "10.*"}
+```
+
+#### Deliverable 8:
+
 
 
