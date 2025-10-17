@@ -1,6 +1,6 @@
 1.
 
-<img width="969" height="752" alt="Screenshot 2025-10-17 at 2 29 43 PM" src="https://github.com/user-attachments/assets/88388207-2ddd-460a-9c99-053daf90b629" />
+<img width="1047" height="743" alt="Screenshot 2025-10-17 at 2 50 11 PM" src="https://github.com/user-attachments/assets/e3fe6584-8385-47e5-b37f-d079acee1882" />
 
 2.
 
