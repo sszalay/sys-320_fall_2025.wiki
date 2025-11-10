@@ -3,7 +3,7 @@ Run the command `nano ~/.nanorc`. Then write the line `set linenumbers`. `Ctrl +
 
 <img width="837" height="525" alt="Screenshot 2025-11-10 at 2 33 32 PM" src="https://github.com/user-attachments/assets/666fe02e-21fd-462a-a53a-f9df25938d14" />
 
-###Deliverable 1
+### Deliverable 1
 
 2.
 
